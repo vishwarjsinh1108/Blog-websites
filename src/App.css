@@ -1,0 +1,204 @@
+:root {
+  --bg: #0b0b0b;
+  --text: #e9e9e9;
+  --muted: #bdbdbd;
+  --accent: #c1121f;
+  --gold: #e8d8a6;
+  --card-bg: #101010;
+  --card-border: #1a1a1a;
+  --badge-bg: #151515;
+  --badge-border: #222;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+a:hover {
+  color: #fff;
+}
+
+/* Main container */
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 16px 60px;
+}
+
+/* Hero section */
+.hero {
+  padding: 40px 0 20px;
+  border-bottom: 1px solid #151515;
+  margin-bottom: 32px;
+  text-align: center;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+/* Grid layout for posts */
+.grid {
+  display: grid;
+  gap: 24px;
+}
+.grid.cols-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Card styles */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 18px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+.card p {
+  margin: 0 0 12px;
+  color: black;
+  width: 100%;
+  font-weight: 400;
+  font-size: 14px;
+  /* line-height: 1.6; */
+}
+
+/* Buttons */
+.btn {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+.btn-outline-primary {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  background: transparent;
+}
+.btn-outline-primary:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.btn-outline-danger {
+  color: #ff4c4c;
+  border: 1px solid #ff4c4c;
+  background: transparent;
+}
+.btn-outline-danger:hover {
+  background: #ff4c4c;
+  color: #fff;
+}
+.btn-link {
+  color: var(--gold);
+  background: none;
+  border: none;
+  padding: 0;
+}
+.btn-link:hover {
+  color: #fff;
+}
+
+/* Badges and tags */
+.badge {
+  display: inline-block;
+  background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  margin-right: 6px;
+}
+
+/* Sections */
+.section {
+  margin: 32px 0;
+}
+.section h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--gold);
+}
+
+/* Lists */
+.list {
+  padding-left: 20px;
+  line-height: 1.8;
+  color: #d8d8d8;
+}
+
+/* Post Details Page */
+.post-details img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.post-details h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+.post-details .lead {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #d8d8d8;
+  margin-bottom: 16px;
+}
+.post-details .meta {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid.cols-3 {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 26px;
+  }
+}
+
+.main{
+    background-color: #101010 !important;
+    border: 1px solid #1a1a1a !important;
+    color: white !important;
+}

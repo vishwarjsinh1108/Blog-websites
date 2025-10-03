@@ -1,0 +1,184 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "My Ultimate Guide on How to Start a Blog and Dominate Your Niche",
+      "description": "A 9,000-word guide on how to start a blog and dominate your niche.",
+      "content": "Starting a blog is easier than ever, but standing out requires planning. This guide covers everything from setup to growth.\n\nChoose a specific niche and target audience. The more focused your blog, the easier it is to attract dedicated readers.\n\nInvest in quality design and user experience. A clean layout, responsive design, and easy navigation keep readers engaged.\n\nCreate a content calendar and stick to it. Consistency signals reliability to both readers and search engines.\n\nFinally, leverage social media, email marketing, and guest posting to expand your reach and establish authority in your niche.",
+      "author": "Soham shah",
+      "date": "2025-09-25",
+      "category": "Guides",
+      "image": "https://picsum.photos/600/400?random=2",
+      "likes": 25,
+      "views": 500,
+      "tags": [
+        "blogging",
+        "guide",
+        "niche"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "10 Mistakes Every Beginner Blogger Makes",
+      "description": "Avoid these mistakes to become a successful blogger faster.",
+      "content": "Beginner bloggers often make predictable mistakes that slow growth. Here’s what to watch out for.\n\n1. Inconsistent posting: Skipping weeks reduces audience trust. Stick to a schedule.\n\n2. Ignoring SEO: Search traffic is vital. Learn basic SEO for your posts.\n\n3. Overcomplicating design: A cluttered site confuses readers. Keep it clean.\n\n4. Not promoting content: Write great posts but share them on social media and email.\n\n5. Focusing solely on money: Monetization comes later. Build value first, revenue will follow.",
+      "author": "Raj",
+      "date": "2025-09-18",
+      "category": "Tips",
+      "image": "https://picsum.photos/600/400?random=4",
+      "likes": 12,
+      "views": 220,
+      "tags": [
+        "beginner",
+        "mistakes",
+        "blogging"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "How to Monetize Your Blog Effectively",
+      "description": "Learn proven strategies to make money blogging.",
+      "content": "Monetizing your blog requires planning and the right strategies. Here’s how to start earning.\n\nFirst, explore affiliate marketing. Promote products relevant to your niche and earn commissions.\n\nSecond, offer digital products or courses. Share your expertise and provide value to your readers.\n\nThird, consider sponsored posts. Brands pay for exposure to your audience if your blog has influence.\n\nFourth, use display ads carefully. Too many ads reduce user experience, but strategic placement can generate revenue.\n\nFinally, build an email list to maintain a loyal audience that trusts your recommendations.",
+      "author": "Janvi desai",
+      "date": "2025-09-15",
+      "category": "Monetization",
+      "image": "https://picsum.photos/600/400?random=5",
+      "likes": 30,
+      "views": 600,
+      "tags": [
+        "money",
+        "income",
+        "blogging"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "SEO Tips for Bloggers: Rank Higher on Google",
+      "description": "Optimize your blog posts for search engines to increase traffic.",
+      "content": "SEO is essential for getting traffic to your blog. Without it, even great content may go unseen.\n\nStart with keyword research. Use tools to find what your audience is searching for.\n\nOptimize your on-page SEO: meta tags, headings, and image alt texts all matter.\n\nFocus on building backlinks from reputable sites to improve authority.\n\nFinally, track your performance using analytics to adjust your strategy for better results.",
+      "author": "Akash bhoi",
+      "date": "2025-09-12",
+      "category": "SEO",
+      "image": "https://picsum.photos/600/400?random=6",
+      "likes": 22,
+      "views": 450,
+      "tags": [
+        "SEO",
+        "search",
+        "blogging"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Content Planning for Maximum Engagement",
+      "description": "Plan your content to attract and retain readers effectively.",
+      "content": "Good content planning ensures consistent engagement. Here’s how to plan effectively.\n\nCreate a content calendar with weekly topics to stay organized.\n\nBalance content types: tutorials, opinions, and lists to appeal to different readers.\n\nEngage readers by ending posts with questions or calls to action.\n\nReview analytics to understand which content performs best and refine future posts.",
+      "author": "Manasvi jetavat",
+      "date": "2025-09-10",
+      "category": "Content",
+      "image": "https://picsum.photos/600/400?random=7",
+      "likes": 15,
+      "views": 300,
+      "tags": [
+        "content",
+        "planning",
+        "engagement"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Top 5 Tools Every Blogger Should Use",
+      "description": "Boost your blogging productivity with these essential tools.",
+      "content": "The right tools save time and improve blog quality. Here are five essential ones.\n\n1. Grammarly: Improves grammar and readability.\n\n2. Canva: Design graphics and featured images.\n\n3. Google Analytics: Track visitor behavior and traffic.\n\n4. Ahrefs or SEMrush: SEO research and backlink analysis.\n\n5. Trello or Notion: Organize your content calendar and ideas efficiently.",
+      "author": "Urvish Patel",
+      "date": "2025-09-08",
+      "category": "Tools",
+      "image": "https://picsum.photos/600/400?random=8",
+      "likes": 20,
+      "views": 400,
+      "tags": [
+        "tools",
+        "productivity",
+        "blogging"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "How to Build a Blogging Community",
+      "description": "Engage your audience and grow your blog community.",
+      "content": "A strong community keeps readers coming back. Here’s how to build one.\n\nEngage in comments and reply to emails promptly to foster connection.\n\nCreate social media groups or forums for readers to interact.\n\nHost webinars or live Q&A sessions to provide value and interaction.\n\nEncourage guest contributions and collaboration to make readers feel included.",
+      "author": "Sujan Patel",
+      "date": "2025-09-05",
+      "category": "Community",
+      "image": "https://picsum.photos/600/400?random=9",
+      "likes": 18,
+      "views": 350,
+      "tags": [
+        "community",
+        "engagement",
+        "blogging"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "The Ultimate Guide to Guest Posting",
+      "description": "Expand your reach by contributing to other blogs effectively.",
+      "content": "➡️ Guest posting is a powerful way to reach new audiences. Here’s a complete guide.\n\nFind blogs in your niche with engaged readers and open guest post opportunities.\n\nPitch unique and valuable ideas tailored to their audience.\n\nWrite high-quality content that includes a relevant bio and links back to your blog.\n\nPromote your post on social media to maximize exposure and traffic from the new audience.",
+      "author": "Yash Patel",
+      "date": "2025-09-03",
+      "category": "Marketing",
+      "image": "https://picsum.photos/600/400?random=10",
+      "likes": 28,
+      "views": 480,
+      "tags": [
+        "guest-posting",
+        "marketing",
+        "blogging"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "How to Use Social Media to Grow Your Blog",
+      "description": "Promote your blog effectively across social media platforms.",
+      "content": "Social media drives traffic and engagement. Here’s how to leverage it.\n\nChoose platforms where your audience spends time.\n\nShare your blog posts consistently and create platform-specific content.\n\nEngage with followers by replying to comments and messages.\n\nUse analytics to identify what content performs best and optimize your social strategy.",
+      "author": "Meet Patel",
+      "date": "2025-09-01",
+      "category": "Marketing",
+      "image": "https://picsum.photos/600/400?random=11",
+      "likes": 24,
+      "views": 420,
+      "tags": [
+        "social-media",
+        "promotion",
+        "blogging"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Email Marketing Tips for Bloggers",
+      "description": "Build your email list and convert subscribers into loyal readers.",
+      "content": "Email marketing is one of the most powerful tools for bloggers.\n\nStart by offering a lead magnet like a free guide or checklist.\n\nSegment your email list for targeted campaigns based on interests.\n\nSend consistent, valuable content to maintain engagement and trust.\n\nUse automation to nurture readers and guide them toward your products or blog updates.",
+      "author": "Prem mali",
+      "date": "2025-08-28",
+      "category": "Marketing",
+      "image": "https://picsum.photos/600/400?random=12",
+      "likes": 19,
+      "views": 380,
+      "tags": [
+        "email",
+        "marketing",
+        "blogging"
+      ]
+    },
+    {
+      "id": "5897",
+      "title": "dcsknl",
+      "description": "dclkns,sd",
+      "content": "clinkdscas",
+      "author": "dcnskl",
+      "date": "2025-10-03",
+      "category": "cnsklsd",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.oqS6Tt-p6kqtVj2fmphd1wHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3"
+    }
+  ]
+}
